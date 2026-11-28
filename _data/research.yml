@@ -1,103 +1,144 @@
-# Rendered by _pages/research.md. `group` is featured (card with "More details") or additional.
+# Rendered by _pages/research.md. `group` is featured (card with figure and key findings) or additional.
 projects:
   - id: vesicle-leaflet-asymmetry
     group: featured
-    title: Curvature-Induced Leaflet Asymmetry in Flip-Flop and Phase Behavior of Lipid Vesicles
+    title: Curvature-Induced Leaflet Asymmetry in Small Vesicles
     period: Jul 2024 – Present
-    image: /assets/img/projects/vesicle_asymmetry.png
-    image_alt: Coarse-grained DPPC/cholesterol vesicle showing the inner and outer leaflets.
-    description: >-
-      Identified curvature-induced leaflet asymmetry in cholesterol flip-flop dynamics and phase behavior using coarse-grained MD simulations. Analyzed
-      leaflet-specific structural properties, cholesterol flip-flop dynamics, and free-energy profiles across varying cholesterol concentrations.
-    methods: Coarse-grained MD (Martini) · Area per molecule · P2 order parameter · Cholesterol flip-flop · Free-energy profiles
+    status: Submitted
+    image: /assets/img/projects/vesicle_asymmetry_toc.jpg
+    image_alt: Orientational order parameter and cholesterol flip-flop rate of the inner and outer leaflets versus cholesterol mole fraction, compared with a flat bilayer.
+    question: >-
+      Can membrane curvature split the two leaflets of a single bilayer into different phases and bias the direction of cholesterol flip-flop?
+    findings:
+      - Curvature decouples the inner and outer leaflets of DPPC/cholesterol vesicles into two physically distinct leaflets.
+      - Curvature speeds up cholesterol flip-flop, and at low cholesterol the flip-flop toward the outer leaflet becomes much slower.
+      - The outer leaflet stays liquid-disordered even at high cholesterol, while the inner leaflet and flat bilayers become ordered.
     details:
       - >-
-        In small vesicles, the high curvature makes the inner and outer leaflets differ in area and lipid packing. Using coarse-grained Martini simulations
-        of DPPC/cholesterol vesicles, I study how this curvature induces asymmetry in cholesterol flip-flop dynamics and phase behavior between the two
-        leaflets.
-    papers:
-      - citation: >-
-          J. Yang<sup>†</sup>, <strong>W. Jung</strong><sup>†</sup>, E. S. Song, S. Kwon, Y. Oh, and B. J. Sung*, Curvature Decouples Phase Behavior and
-          Cholesterol Flip-Flop between the Inner and Outer Leaflets of Small Unilamellar Vesicles. Submitted.
+        <strong>Background.</strong> Membrane curvature is pronounced in small unilamellar vesicles and exosomes. It is known to expand the area per
+        lipid and sort lipids within a leaflet, but whether it can drive the two leaflets of one bilayer into different phases, and bias the direction of
+        cholesterol flip-flop, had not been established.
+      - >-
+        <strong>Approach.</strong> We simulated coarse-grained (Martini) DPPC/cholesterol vesicles with diameters of 20 and 27 nm and flat bilayers at
+        cholesterol mole fractions from 0.1 to 0.5, and compared leaflet-resolved area per molecule, local cholesterol fraction, orientational order,
+        flip-flop rates, and free-energy profiles.
+      - >-
+        <strong>Findings.</strong> The concave inner leaflet packs tightly and orders with cholesterol (L<sub>d</sub> → L<sub>o</sub>), like a flat
+        bilayer, while the convex outer leaflet remains disordered even at a cholesterol fraction of 0.5. Curvature lowers the flip-flop barrier, so
+        cholesterol flips faster than in flat bilayers, and at low cholesterol the flip-flop toward the outer leaflet is markedly slower than toward the
+        inner leaflet.
+    figures:
+      - image: /assets/img/projects/detail_asym_phase.jpg
+        wide: true
+        alt: Orientational order parameters of flat bilayers and small and large vesicles, snapshots of the inner and outer leaflets, and segmental order profiles.
+        caption: >-
+          Orientational order versus cholesterol fraction for flat bilayers and the inner and outer leaflets of vesicles. At a cholesterol fraction of 0.5
+          the inner leaflet is ordered, while the outer leaflet stays disordered.
+      - image: /assets/img/projects/detail_asym_flipflop.png
+        wide: true
+        alt: Cholesterol flip-flop rate versus cholesterol fraction, direction-resolved rates in small vesicles, and flip-flop flux.
+        caption: >-
+          Cholesterol flip-flop rate for flat bilayers and vesicles (A), the inner-to-outer and outer-to-inner rates in small vesicles (B), and the
+          flip-flop flux (C).
+    methods: [Coarse-grained MD (Martini), DPPC/cholesterol vesicles, Order parameter, Flip-flop kinetics]
+    paper: >-
+      J. Yang<sup>†</sup>, <strong>W. Jung</strong><sup>†</sup>, E. S. Song, S. Kwon, Y. Oh, and B. J. Sung*, Curvature Decouples Phase Behavior and Cholesterol
+      Flip-Flop between the Inner and Outer Leaflets of Small Unilamellar Vesicles. Submitted.
 
   - id: vesicle-equilibration
     group: featured
-    title: Hybrid Monte Carlo–Molecular Dynamics for Reliable Lipid Vesicle Equilibration
+    title: "Time to Revisit: Do We Really Equilibrate a Vesicle?"
     period: Mar 2025 – Present
-    image: /assets/img/projects/vesicle_equilibration_thumb.png
-    image_alt: Lipid-swap Monte Carlo move between the inner and outer leaflets of a vesicle.
-    description: >-
-      Developed a hybrid MC–MD method using interleaflet lipid swaps for efficient equilibration of ternary lipid vesicles. Evaluated the traditional pore
-      equilibration method by analyzing the convergence of leaflet composition, lipid numbers, and internal water content, and validated equilibrium
-      properties against hybrid MC–MD.
-    methods: Hybrid MC–MD · Interleaflet lipid swaps · Metropolis criterion · GROMACS 2025 · Leaflet composition convergence
+    status: In preparation
+    image: /assets/img/projects/vesicle_equilibration_mcmd.jpg
+    image_alt: Hybrid MC–MD cycle rendered from a vesicle membrane, MD then an interleaflet lipid swap then MD.
+    image_caption: MD → Monte Carlo lipid swap between leaflets → MD
+    question: >-
+      Lipids move between vesicle leaflets far more slowly than MD can follow, so how do we know a simulated vesicle has reached equilibrium?
+    findings:
+      - I developed a hybrid Monte Carlo–molecular dynamics (MC–MD) method that swaps lipids between leaflets, giving an independent equilibrium reference.
+      - With the widely used pore-mediated protocol, leaflet populations, compositions, and internal water of ternary vesicles take about 40 µs to converge.
+      - The fully converged state matches the MC–MD equilibrium, whereas kinetically trapped states differ and keep changing after the pores close.
     details:
       - >-
-        Building on the asymmetry found in binary vesicles, I am extending my research to more complex ternary vesicles known to form raft-like domains.
-        Interpreting phase behavior in these systems requires well-defined equilibrium conditions. In molecular dynamics, however, phospholipid flip-flop is
-        far slower than accessible simulation times, so the leaflet composition of a vesicle stays close to the initial guess made when the system is built.
+        <strong>Background.</strong> In MD, phospholipid flip-flop is far slower than accessible simulation times, so the leaflet composition of a
+        vesicle stays close to the initial guess made when it is built. A common remedy opens artificial pores so that lipids and water can redistribute,
+        but how long the pores must stay open, and whether the result is truly at equilibrium, had not been tested systematically for multicomponent
+        vesicles.
       - >-
-        To address this, I am developing a vesicle equilibration methodology based on hybrid Monte Carlo–molecular dynamics (MC–MD). Periodically during MD,
-        Monte Carlo moves swap lipids between the inner and outer leaflets and are accepted or rejected with the Metropolis criterion based on the energy
-        change, allowing the leaflet composition to relax on timescales that plain MD cannot reach. The method is implemented directly in GROMACS 2025, and
-        the code will be released publicly.
+        <strong>Approach.</strong> For DPPC/DIPC/cholesterol vesicles, I followed pore-mediated equilibration for about 60 µs and closed the pores
+        after 0.1, 1, and 10 µs to create kinetically trapped states. As an independent reference, I implemented a hybrid MC–MD scheme in GROMACS in
+        which 1 ns MD segments alternate with Metropolis swap moves of DPPC and DIPC between the leaflets, while cholesterol redistributes by
+        spontaneous flip-flop.
+      - >-
+        <strong>Findings.</strong> Leaflet populations, compositions, and internal water converge only after about 40 µs. The converged vesicle agrees
+        with the MC–MD state in composition, structure, and dynamics, and MC–MD reaches it at more than 14 times lower computational cost. Vesicles
+        closed early differ in packing, order, and diffusion, and some continue to leak water or change domain size and shape after the pores close.
     figures:
-      - image: /assets/img/projects/vesicle_equilibration_eq2.png
-        alt: Lipid-swap Monte Carlo move between a DPPC and a DIPC in opposite leaflets.
+      - image: /assets/img/projects/detail_eq_poreeq.png
+        alt: Internal water, inner-leaflet area, leaflet compositions, and lipid numbers during pore-mediated equilibration over 60 microseconds.
         caption: >-
-          Lipid-swap Monte Carlo move. A DPPC and a DIPC in opposite leaflets exchange places, and the swap is accepted with the Metropolis criterion based
-          on the energy change ΔE = E<sub>aft</sub> − E<sub>bef</sub>.
-      - image: /assets/img/projects/vesicle_equilibration_eq1.png
-        alt: Inner-leaflet DPPC fraction versus time for the pore method and MC–MD.
+          Pore-mediated equilibration: internal water, leaflet compositions, and lipid numbers approach their final values only after about 40 µs.
+      - image: /assets/img/projects/detail_eq_poreclose.png
+        alt: Inner-leaflet DPPC fraction, lipid numbers, and internal water of vesicles whose pores were closed after 0.1, 1, and 10 microseconds.
         caption: >-
-          Inner-leaflet DPPC fraction X<sub>Inner, DPPC</sub> during equilibration. The pore method converges in about 20 µs, whereas MC–MD converges in
-          about 250 ns, roughly 80 times faster.
-    papers:
-      - citation: >-
-          <strong>W. Jung</strong> and B. J. Sung*, Time to Revisit: Do We Really Equilibrate a Vesicle? Manuscript in preparation.
+          Closing the pores after 0.1, 1, and 10 µs leaves kinetically trapped vesicles that differ from the equilibrated state V<sub>eq</sub>.
+    methods: [Hybrid MC–MD, Interleaflet lipid swaps, GROMACS, Ternary vesicles, Pore-mediated equilibration]
+    paper: >-
+      <strong>W. Jung</strong> and B. J. Sung*, Time to Revisit: Do We Really Equilibrate a Vesicle? In preparation.
 
   - id: metallic-glass-fatigue
     group: featured
-    title: Microscopic Fatigue Mechanisms in Metallic Glasses Using Machine-Learned Interatomic Potentials
+    title: Structural Origin of Composition-Dependent Fatigue in Zr–Ni–Al Metallic Glasses
     period: Mar 2026 – Present
-    image: /assets/img/projects/metallic_glass_3.png
-    image_alt: A full icosahedral cluster in a Zr–Ni–Al metallic glass.
-    description: >-
-      Developed a DFT-trained Moment Tensor Potential (MTP) for Zr–Ni–Al metallic glasses across a wide range of compositions, validating structural and
-      dynamical properties. Currently investigating microscopic fatigue mechanisms under cyclic loading by analyzing atomic-scale correlations between local
-      structure and non-affine deformation.
-    methods: DFT · Moment Tensor Potential · Cyclic-loading MD · Icosahedral cluster networks · Non-affine deformation
+    status: In preparation
+    image: /assets/img/projects/metallic_glass_cycle_ico.jpg
+    image_alt: Strain-controlled compression and release cycles of a Zr–Ni–Al glass, and the icosahedral network before loading with a single icosahedron and the largest connected network enlarged.
+    image_caption: Cyclic compression and the icosahedral network before loading
+    question: >-
+      The fatigue limit of Zr–Ni–Al glasses rises with Al content, but which structural feature is responsible at the atomic level?
+    findings:
+      - I trained a moment tensor potential on DFT data to simulate Zr–Ni–Al glasses across compositions and under cyclic loading.
+      - Al strengthens the Zr–Al preference and links Al-centered icosahedra into a network, while the types of coordination polyhedra barely change.
+      - The first compression cycle weakens the chemical short-range order, and later cycles do not restore it, making it a candidate descriptor for fatigue.
     details:
       - >-
-        Metallic glasses combine high strength with the absence of crystalline defects, yet their fatigue limits are low, and the general mechanism behind
-        this remains unclear. Addressing this question requires simulations across a broad range of compositions with accuracy close to first-principles
-        calculations.
+        <strong>Background.</strong> The fatigue limit of Zr–Ni–Al metallic glasses increases with Al content. Composition changes the short- and
+        medium-range order of a glass, but which structural feature controls the fatigue response is not known, and classical potentials are not
+        accurate enough to compare compositions.
       - >-
-        To this end, I developed a machine-learning interatomic potential (MLIP) for Zr–Ni–Al metallic glasses trained on DFT data. Using MD simulations of
-        cyclic loading, I am now studying how local atomic structure, such as icosahedral clusters and their networks, relates to atomic rearrangements, to
-        uncover the microscopic mechanisms of fatigue in metallic glasses.
+        <strong>Approach.</strong> I trained a moment tensor potential on DFT energies, forces, and stresses (R<sup>2</sup> ≥ 0.94 for all), prepared
+        four glasses (Zr<sub>9</sub>Ni<sub>3</sub>Al<sub>1</sub>, Zr<sub>7</sub>Ni<sub>3</sub>Al<sub>1</sub>, Zr<sub>9</sub>Ni<sub>3</sub>Al<sub>3</sub>,
+        Zr<sub>7</sub>Ni<sub>3</sub>Al<sub>3</sub>) by melt quenching, and analyzed their inherent structures with Voronoi polyhedra, full-icosahedron
+        networks, and the chemical short-range order parameter under uniaxial and cyclic compression.
+      - >-
+        <strong>Findings.</strong> Adding Al strengthens the Zr–Al preference and connects Al-centered full icosahedra into a network that contains
+        about 85% of them, compared with about 20% in the Al-poor glasses, while the polyhedron types barely change. Beyond yield, nearly every atom
+        changes its neighbors, yet the polyhedron statistics are restored. Under cyclic compression, the chemical short-range order is weakened toward a
+        random mixture in the first cycle and is not recovered, which makes it a candidate descriptor for fatigue; the comparison across compositions is
+        in progress.
     figures:
-      - image: /assets/img/projects/metallic_glass_1.png
-        alt: Parity plot of MTP versus DFT energies.
-        caption: Parity plot of the moment tensor potential (MTP) against DFT energies.
-      - image: /assets/img/projects/metallic_glass_2.png
-        alt: Parity plot of MTP versus DFT forces.
-        caption: Parity plot of the MTP against DFT forces.
-      - image: /assets/img/projects/metallic_glass_5.png
-        alt: Stress–strain curves under strain-controlled cyclic loading.
-        caption: Strain-controlled cyclic loading of Zr<sub>7</sub>Ni<sub>3</sub>Al<sub>1</sub> (R = 0.1, ε<sub>max</sub> = 0.02–0.06) over 100 cycles.
-      - image: /assets/img/projects/metallic_glass_4.png
-        alt: Connected network of icosahedral clusters and the largest-cluster fraction for four compositions.
+      - image: /assets/img/projects/detail_mg_ico.png
+        alt: Fraction of atoms at full-icosahedron centers by element and the fraction of full icosahedra in the largest connected cluster for four glasses.
         caption: >-
-          Connected network of icosahedral clusters and the largest cluster as a fraction of all icosahedra for four compositions (931 =
-          Zr<sub>9</sub>Ni<sub>3</sub>Al<sub>1</sub>, 731 = Zr<sub>7</sub>Ni<sub>3</sub>Al<sub>1</sub>, 933 = Zr<sub>9</sub>Ni<sub>3</sub>Al<sub>3</sub>, 733
-          = Zr<sub>7</sub>Ni<sub>3</sub>Al<sub>3</sub>).
+          Full icosahedra by central element (A) and the fraction in the largest connected cluster (B) for the four glasses.
+      - image: /assets/img/projects/detail_mg_csro.png
+        alt: Chemical short-range order parameter of six element pairs for four glasses.
+        caption: >-
+          Chemical short-range order η<sub>αβ</sub> of the six element pairs; positive values mark preferred pairs.
+      - image: /assets/img/projects/detail_mg_fatigue_structure.png
+        wide: true
+        alt: Voronoi polyhedron fractions, icosahedral network, and chemical short-range order of Zr9Ni3Al1 over 100 compression cycles at two strain amplitudes.
+        caption: >-
+          Structure of Zr<sub>9</sub>Ni<sub>3</sub>Al<sub>1</sub> at the strain minimum of each cycle for ε<sub>max</sub> = 0.04 (top) and 0.10
+          (bottom): polyhedron fractions, the icosahedral network, and η<sub>αβ</sub>.
+    methods: [DFT, Moment tensor potential (MLIP), Cyclic-loading MD, Voronoi polyhedra, Chemical short-range order]
 
   - id: ai-in-chemistry
     group: additional
     title: "Artificial Intelligence Applications in Chemistry: Trends, Opportunities, and Challenges"
     period: Jun 2025 – Dec 2025
     funding: Rebellions Inc. (NPU Developer)
-    description: >-
-      Conducted an independent analysis of AI applications and emerging technologies across major fields of chemistry. Evaluated representative case
-      studies, scalability, potential applications, and limitations of AI-based approaches.
+    question: >-
+      An independent analysis of AI applications and emerging technologies across major fields of chemistry, evaluating representative case studies,
+      scalability, potential applications, and limitations of AI-based approaches.
