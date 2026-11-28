@@ -5,8 +5,17 @@ projects:
     title: Curvature-Induced Leaflet Asymmetry in Small Vesicles
     period: Jul 2024 – Present
     status: Submitted
-    image: /assets/img/projects/vesicle_asymmetry_toc.jpg
-    image_alt: Orientational order parameter and cholesterol flip-flop rate of the inner and outer leaflets versus cholesterol mole fraction, compared with a flat bilayer.
+    visual:
+      - - src: /assets/img/projects/vesicle_asymmetry_toc.jpg
+          ratio: 1.857
+          alt: Orientational order parameter and cholesterol flip-flop rate of the inner and outer leaflets versus cholesterol fraction, compared with a flat bilayer.
+      - - src: /assets/img/projects/detail_asym_phase.jpg
+          ratio: 1.558
+          alt: Orientational order parameters of flat bilayers and vesicles, snapshots of the inner and outer leaflets, and segmental order profiles.
+      - - src: /assets/img/projects/detail_asym_flipflop.png
+          ratio: 3.390
+          alt: Cholesterol flip-flop rate versus cholesterol fraction, direction-resolved rates in small vesicles, and flip-flop flux.
+    visual_caption: Leaflet order and cholesterol flip-flop in vesicles compared with flat bilayers
     question: >-
       Can membrane curvature split the two leaflets of a single bilayer into different phases and bias the direction of cholesterol flip-flop?
     findings:
@@ -28,18 +37,16 @@ projects:
         cholesterol flips faster than in flat bilayers, and at low cholesterol the flip-flop toward the outer leaflet is markedly slower than toward the
         inner leaflet.
     figures:
-      - image: /assets/img/projects/detail_asym_phase.jpg
-        wide: true
-        alt: Orientational order parameters of flat bilayers and small and large vesicles, snapshots of the inner and outer leaflets, and segmental order profiles.
+      - image: /assets/img/projects/detail_asym_profile.png
+        ratio: 1.042
+        alt: Free-energy profiles for cholesterol flip-flop in flat bilayers and small vesicles, the free-energy difference between leaflets, and the flip-flop barrier.
         caption: >-
-          Orientational order versus cholesterol fraction for flat bilayers and the inner and outer leaflets of vesicles. At a cholesterol fraction of 0.5
-          the inner leaflet is ordered, while the outer leaflet stays disordered.
-      - image: /assets/img/projects/detail_asym_flipflop.png
-        wide: true
-        alt: Cholesterol flip-flop rate versus cholesterol fraction, direction-resolved rates in small vesicles, and flip-flop flux.
+          Free-energy profiles of cholesterol flip-flop: curvature lowers the barrier and biases the inner and outer leaflets.
+      - image: /assets/img/projects/detail_asym_mobility.png
+        ratio: 1.078
+        alt: Mean-square displacements, diffusion coefficients, and short-time mobility of lipids in flat bilayers and vesicles.
         caption: >-
-          Cholesterol flip-flop rate for flat bilayers and vesicles (A), the inner-to-outer and outer-to-inner rates in small vesicles (B), and the
-          flip-flop flux (C).
+          Lipid mobility: diffusion in the outer leaflet stays fast, while the inner leaflet slows like a flat bilayer as cholesterol increases.
     methods: [Coarse-grained MD (Martini), DPPC/cholesterol vesicles, Order parameter, Flip-flop kinetics]
     paper: >-
       J. Yang<sup>†</sup>, <strong>W. Jung</strong><sup>†</sup>, E. S. Song, S. Kwon, Y. Oh, and B. J. Sung*, Curvature Decouples Phase Behavior and Cholesterol
@@ -50,9 +57,20 @@ projects:
     title: "Time to Revisit: Do We Really Equilibrate a Vesicle?"
     period: Mar 2025 – Present
     status: In preparation
-    image: /assets/img/projects/vesicle_equilibration_mcmd.jpg
-    image_alt: Hybrid MC–MD cycle rendered from a vesicle membrane, MD then an interleaflet lipid swap then MD.
-    image_caption: MD → Monte Carlo lipid swap between leaflets → MD
+    visual:
+      - - src: /assets/img/projects/eq_vesicle_pore.jpg
+          ratio: 1.000
+          alt: Cross-section of a DPPC/DIPC/cholesterol vesicle with pores open.
+        - src: /assets/img/projects/eq_vesicle_closed.jpg
+          ratio: 1.008
+          alt: Cross-section of the same vesicle with the pores closed.
+      - - src: /assets/img/projects/vesicle_equilibration_mcmd.jpg
+          ratio: 1.462
+          alt: Hybrid MC–MD cycle rendered from a vesicle membrane, MD then an interleaflet lipid swap then MD.
+      - - src: /assets/img/projects/eq_mcmd_data.png
+          ratio: 1.142
+          alt: Leaflet compositions and internal water during hybrid MC–MD equilibration, and its computational cost compared with pore-mediated equilibration.
+    visual_caption: Pores open and closed (top); hybrid MC–MD, 14× cheaper than the pore method (bottom)
     question: >-
       Lipids move between vesicle leaflets far more slowly than MD can follow, so how do we know a simulated vesicle has reached equilibrium?
     findings:
@@ -76,10 +94,12 @@ projects:
         closed early differ in packing, order, and diffusion, and some continue to leak water or change domain size and shape after the pores close.
     figures:
       - image: /assets/img/projects/detail_eq_poreeq.png
+        ratio: 1.233
         alt: Internal water, inner-leaflet area, leaflet compositions, and lipid numbers during pore-mediated equilibration over 60 microseconds.
         caption: >-
           Pore-mediated equilibration: internal water, leaflet compositions, and lipid numbers approach their final values only after about 40 µs.
       - image: /assets/img/projects/detail_eq_poreclose.png
+        ratio: 1.144
         alt: Inner-leaflet DPPC fraction, lipid numbers, and internal water of vesicles whose pores were closed after 0.1, 1, and 10 microseconds.
         caption: >-
           Closing the pores after 0.1, 1, and 10 µs leaves kinetically trapped vesicles that differ from the equilibrated state V<sub>eq</sub>.
@@ -92,9 +112,14 @@ projects:
     title: Structural Origin of Composition-Dependent Fatigue in Zr–Ni–Al Metallic Glasses
     period: Mar 2026 – Present
     status: In preparation
-    image: /assets/img/projects/metallic_glass_cycle_ico.jpg
-    image_alt: Strain-controlled compression and release cycles of a Zr–Ni–Al glass, and the icosahedral network before loading with a single icosahedron and the largest connected network enlarged.
-    image_caption: Cyclic compression and the icosahedral network before loading
+    visual:
+      - - src: /assets/img/projects/metallic_glass_cycle_ico.jpg
+          ratio: 0.884
+          alt: Strain-controlled compression and release cycles of a Zr–Ni–Al glass, and the icosahedral network before loading with a single icosahedron and the largest connected network enlarged.
+      - - src: /assets/img/projects/detail_mg_csro.png
+          ratio: 2.116
+          alt: Chemical short-range order parameter of six element pairs for four glasses.
+    visual_caption: Cyclic compression and the icosahedral network (top); chemical short-range order of the four glasses (bottom)
     question: >-
       The fatigue limit of Zr–Ni–Al glasses rises with Al content, but which structural feature is responsible at the atomic level?
     findings:
@@ -119,19 +144,15 @@ projects:
         in progress.
     figures:
       - image: /assets/img/projects/detail_mg_ico.png
+        ratio: 1.827
         alt: Fraction of atoms at full-icosahedron centers by element and the fraction of full icosahedra in the largest connected cluster for four glasses.
         caption: >-
           Full icosahedra by central element (A) and the fraction in the largest connected cluster (B) for the four glasses.
-      - image: /assets/img/projects/detail_mg_csro.png
-        alt: Chemical short-range order parameter of six element pairs for four glasses.
+      - image: /assets/img/projects/detail_mg_cycle_csro.png
+        ratio: 0.484
+        alt: Chemical short-range order parameter of six element pairs in Zr9Ni3Al1 over 100 compression cycles at strain amplitudes of 0.04 and 0.10.
         caption: >-
-          Chemical short-range order η<sub>αβ</sub> of the six element pairs; positive values mark preferred pairs.
-      - image: /assets/img/projects/detail_mg_fatigue_structure.png
-        wide: true
-        alt: Voronoi polyhedron fractions, icosahedral network, and chemical short-range order of Zr9Ni3Al1 over 100 compression cycles at two strain amplitudes.
-        caption: >-
-          Structure of Zr<sub>9</sub>Ni<sub>3</sub>Al<sub>1</sub> at the strain minimum of each cycle for ε<sub>max</sub> = 0.04 (top) and 0.10
-          (bottom): polyhedron fractions, the icosahedral network, and η<sub>αβ</sub>.
+          η<sub>αβ</sub> of Zr<sub>9</sub>Ni<sub>3</sub>Al<sub>1</sub> over 100 cycles, ε<sub>max</sub> = 0.04 (top) and 0.10 (bottom).
     methods: [DFT, Moment tensor potential (MLIP), Cyclic-loading MD, Voronoi polyhedra, Chemical short-range order]
 
   - id: ai-in-chemistry
