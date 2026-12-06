@@ -1,5 +1,6 @@
 # Rendered by _pages/research.md. `group` is featured (card with figures and key findings) or additional.
-# visual: rows of thumbnail images (same height within a row; ratio = width / height); visual_width sets the figure column.
+# visual: rows of thumbnail images, each with a one-line caption (same height within a row; ratio = width / height); visual_width sets the
+# figure column. Pick visual_width so that the figure column and the text column are about equally tall on a desktop screen.
 # figure_rows: rows of figures in "More details" (same height within a row).
 projects:
   - id: vesicle-leaflet-asymmetry
@@ -7,15 +8,18 @@ projects:
     title: Curvature-Induced Leaflet Asymmetry in Small Vesicles
     period: Jul 2024 – Present
     status: Submitted
-    visual_width: 44%
+    visual_width: 43%
     visual:
-      - - src: /assets/img/projects/vesicle_asymmetry_toc.jpg
-          ratio: 1.857
-          alt: Orientational order parameter and cholesterol flip-flop rate of the inner and outer leaflets versus cholesterol fraction, compared with a flat bilayer.
-      - - src: /assets/img/projects/asym_fig1_system.jpg
-          ratio: 1.561
-          alt: Martini DPPC and cholesterol, snapshots of a flat bilayer and of small and large vesicles, and the area per molecule and local cholesterol fraction of each leaflet.
-    visual_caption: TOC graphic (top) and the simulated systems with leaflet packing (bottom)
+      - caption: Order and cholesterol flip-flop rate of each leaflet
+        images:
+          - src: /assets/img/projects/vesicle_asymmetry_toc.jpg
+            ratio: 1.857
+            alt: Orientational order parameter and cholesterol flip-flop rate of the inner and outer leaflets versus cholesterol fraction, compared with a flat bilayer.
+      - caption: Simulated systems and the packing of each leaflet
+        images:
+          - src: /assets/img/projects/asym_fig1_system.jpg
+            ratio: 1.561
+            alt: Martini DPPC and cholesterol, snapshots of a flat bilayer and of small and large vesicles, and the area per molecule and local cholesterol fraction of each leaflet.
     question: >-
       Can membrane curvature split the two leaflets of a single bilayer into different phases and bias the direction of cholesterol flip-flop?
     findings:
@@ -62,15 +66,18 @@ projects:
     title: "Time to Revisit: Do We Really Equilibrate a Vesicle?"
     period: Mar 2025 – Present
     status: In preparation
-    visual_width: 48%
+    visual_width: 49%
     visual:
-      - - src: /assets/img/projects/eq_fig1_system.jpg
-          ratio: 2.365
-          alt: Martini DPPC, DIPC, and cholesterol; a vesicle with an open pore and its cross section; and a lipid swap between the leaflets in hybrid MC–MD.
-      - - src: /assets/img/projects/eq_fig2_scheme.jpg
-          ratio: 1.724
-          alt: Two equilibration routes, pore-mediated equilibration closed at 0.1, 1, 10, and 40 microseconds, and hybrid MC–MD equilibration without pores.
-    visual_caption: The simulated vesicle and the lipid swap (top); the two equilibration routes (bottom)
+      - caption: A DPPC/DIPC/cholesterol vesicle with an open pore, and a lipid swap between the leaflets in hybrid MC–MD
+        images:
+          - src: /assets/img/projects/eq_fig1_system.jpg
+            ratio: 2.365
+            alt: Martini DPPC, DIPC, and cholesterol; a vesicle with an open pore and its cross section; and a lipid swap between the leaflets in hybrid MC–MD.
+      - caption: Two routes to equilibrium, with pores kept open for 0.1 to 40 µs before closure, or by hybrid MC–MD without pores
+        images:
+          - src: /assets/img/projects/eq_fig2_scheme.jpg
+            ratio: 1.724
+            alt: Two equilibration routes, pore-mediated equilibration closed at 0.1, 1, 10, and 40 microseconds, and hybrid MC–MD equilibration without pores.
     question: >-
       Lipids move between vesicle leaflets far more slowly than MD can follow, so how long must a vesicle be equilibrated, and is the result really at
       equilibrium?
@@ -120,15 +127,18 @@ projects:
     title: Structural Origin of Composition-Dependent Fatigue in Zr–Ni–Al Metallic Glasses
     period: Mar 2026 – Present
     status: In preparation
-    visual_width: 36%
+    visual_width: 34%
     visual:
-      - - src: /assets/img/projects/metallic_glass_cycle_ico.jpg
-          ratio: 0.884
-          alt: Strain-controlled compression and release cycles of a Zr–Ni–Al glass, and the icosahedral network before loading with a single icosahedron and the largest connected network enlarged.
-      - - src: /assets/img/projects/detail_mg_csro.png
-          ratio: 2.116
-          alt: Chemical short-range order parameter of six element pairs for four glasses.
-    visual_caption: Cyclic compression and the icosahedral network (top); chemical short-range order of the four glasses (bottom)
+      - caption: Cyclic compression and the icosahedral network
+        images:
+          - src: /assets/img/projects/metallic_glass_cycle_ico.jpg
+            ratio: 0.884
+            alt: Strain-controlled compression and release cycles of a Zr–Ni–Al glass, and the icosahedral network before loading with a single icosahedron and the largest connected network enlarged.
+      - caption: Chemical short-range order of the four glasses
+        images:
+          - src: /assets/img/projects/detail_mg_csro.png
+            ratio: 2.116
+            alt: Chemical short-range order parameter of six element pairs for four glasses.
     question: >-
       The fatigue limit of Zr–Ni–Al glasses rises with Al content, but which structural feature is responsible at the atomic level?
     findings:
@@ -158,6 +168,12 @@ projects:
         13 meV/atom and activates a third of the atoms; later cycles lower the energy but do not restore the chemical short-range order. The chemical
         order therefore records both the composition and the deformation history, which makes it a candidate descriptor for the fatigue property.
     figure_rows:
+      - - image: /assets/img/projects/mg_fig4_transfer.png
+          ratio: 2.990
+          alt: Density versus Al fraction, static structure factor, and Ni self-diffusion coefficient of Zr–Ni–Al liquids from experiments, an EAM potential, and the MTP.
+          caption: >-
+            Transferability to liquids outside the training set: density versus Al content (A), structure factor (B), and Ni diffusion (C), compared with
+            experiments and an embedded-atom potential.
       - - image: /assets/img/projects/mg_fig3_parity.png
           ratio: 0.947
           alt: MTP versus DFT energies, forces on each element, and normal and shear stresses for the test set.
@@ -169,12 +185,6 @@ projects:
           caption: >-
             Cyclic compression of Zr<sub>9</sub>Ni<sub>3</sub>Al<sub>1</sub> at ε<sub>max</sub> = 0.04 and 0.10: stress, energy, active atoms, and
             atoms that change neighbors.
-      - - image: /assets/img/projects/mg_fig4_transfer.png
-          ratio: 2.990
-          alt: Density versus Al fraction, static structure factor, and Ni self-diffusion coefficient of Zr–Ni–Al liquids from experiments, an EAM potential, and the MTP.
-          caption: >-
-            Transferability to liquids outside the training set: density versus Al content (A), structure factor (B), and Ni diffusion (C), compared with
-            experiments and an embedded-atom potential.
     methods: [DFT, Moment tensor potential (MLIP), Cyclic-loading MD, Voronoi polyhedra, Chemical short-range order]
 
   - id: ai-in-chemistry
