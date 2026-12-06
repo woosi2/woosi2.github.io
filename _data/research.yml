@@ -1,21 +1,21 @@
-# Rendered by _pages/research.md. `group` is featured (card with figure and key findings) or additional.
+# Rendered by _pages/research.md. `group` is featured (card with figures and key findings) or additional.
+# visual: rows of thumbnail images (same height within a row; ratio = width / height); visual_width sets the figure column.
+# figure_rows: rows of figures in "More details" (same height within a row).
 projects:
   - id: vesicle-leaflet-asymmetry
     group: featured
     title: Curvature-Induced Leaflet Asymmetry in Small Vesicles
     period: Jul 2024 – Present
     status: Submitted
+    visual_width: 44%
     visual:
       - - src: /assets/img/projects/vesicle_asymmetry_toc.jpg
           ratio: 1.857
           alt: Orientational order parameter and cholesterol flip-flop rate of the inner and outer leaflets versus cholesterol fraction, compared with a flat bilayer.
-      - - src: /assets/img/projects/detail_asym_phase.jpg
-          ratio: 1.558
-          alt: Orientational order parameters of flat bilayers and vesicles, snapshots of the inner and outer leaflets, and segmental order profiles.
-      - - src: /assets/img/projects/detail_asym_flipflop.png
-          ratio: 3.390
-          alt: Cholesterol flip-flop rate versus cholesterol fraction, direction-resolved rates in small vesicles, and flip-flop flux.
-    visual_caption: Leaflet order and cholesterol flip-flop in vesicles compared with flat bilayers
+      - - src: /assets/img/projects/asym_fig1_system.jpg
+          ratio: 1.561
+          alt: Martini DPPC and cholesterol, snapshots of a flat bilayer and of small and large vesicles, and the area per molecule and local cholesterol fraction of each leaflet.
+    visual_caption: TOC graphic (top) and the simulated systems with leaflet packing (bottom)
     question: >-
       Can membrane curvature split the two leaflets of a single bilayer into different phases and bias the direction of cholesterol flip-flop?
     findings:
@@ -25,28 +25,33 @@ projects:
     details:
       - >-
         <strong>Background.</strong> Membrane curvature is pronounced in small unilamellar vesicles and exosomes. It is known to expand the area per
-        lipid and sort lipids within a leaflet, but whether it can drive the two leaflets of one bilayer into different phases, and bias the direction of
-        cholesterol flip-flop, had not been established.
+        lipid and to sort lipids within a leaflet, but whether it can drive the two leaflets of one bilayer into different phases, and bias the direction
+        of cholesterol flip-flop, had not been established.
       - >-
         <strong>Approach.</strong> We simulated coarse-grained (Martini) DPPC/cholesterol vesicles with diameters of 20 and 27 nm and flat bilayers at
-        cholesterol mole fractions from 0.1 to 0.5, and compared leaflet-resolved area per molecule, local cholesterol fraction, orientational order,
-        flip-flop rates, and free-energy profiles.
+        cholesterol mole fractions from 0.1 to 0.5, and resolved every property by leaflet: area per molecule, local cholesterol fraction, lateral
+        diffusion and short-time mobility, orientational order, and the rates and free-energy profiles of cholesterol flip-flop.
       - >-
-        <strong>Findings.</strong> The concave inner leaflet packs tightly and orders with cholesterol (L<sub>d</sub> → L<sub>o</sub>), like a flat
-        bilayer, while the convex outer leaflet remains disordered even at a cholesterol fraction of 0.5. Curvature lowers the flip-flop barrier, so
-        cholesterol flips faster than in flat bilayers, and at low cholesterol the flip-flop toward the outer leaflet is markedly slower than toward the
-        inner leaflet.
-    figures:
-      - image: /assets/img/projects/detail_asym_profile.png
-        ratio: 1.042
-        alt: Free-energy profiles for cholesterol flip-flop in flat bilayers and small vesicles, the free-energy difference between leaflets, and the flip-flop barrier.
-        caption: >-
-          Free-energy profiles of cholesterol flip-flop: curvature lowers the barrier and biases the inner and outer leaflets.
-      - image: /assets/img/projects/detail_asym_mobility.png
-        ratio: 1.078
-        alt: Mean-square displacements, diffusion coefficients, and short-time mobility of lipids in flat bilayers and vesicles.
-        caption: >-
-          Lipid mobility: diffusion in the outer leaflet stays fast, while the inner leaflet slows like a flat bilayer as cholesterol increases.
+        <strong>Packing and mobility.</strong> The concave inner leaflet is packed more tightly than the convex outer leaflet and is enriched in
+        cholesterol. As cholesterol increases, lipids in the inner leaflet slow down like those in a flat bilayer, whereas lipids in the outer leaflet
+        keep diffusing quickly.
+      - >-
+        <strong>Phase behavior and flip-flop.</strong> The inner leaflet orders from the liquid-disordered (L<sub>d</sub>) to the liquid-ordered
+        (L<sub>o</sub>) phase as a flat bilayer does, while the outer leaflet stays disordered even at a cholesterol fraction of 0.5. Curvature lowers the
+        free-energy barrier of cholesterol flip-flop by about 1–2 k<sub>B</sub>T, so cholesterol flips faster than in flat bilayers, and at low
+        cholesterol the flip-flop toward the outer leaflet is markedly slower than toward the inner leaflet.
+    figure_rows:
+      - - image: /assets/img/projects/detail_asym_mobility.png
+          ratio: 1.078
+          alt: Mean-square displacements, diffusion coefficients, and short-time mobility of lipids in flat bilayers and vesicles.
+          caption: >-
+            Lipid mobility by leaflet: the outer leaflet keeps diffusing quickly, while the inner leaflet slows like a flat bilayer as cholesterol
+            increases.
+        - image: /assets/img/projects/detail_asym_phase.jpg
+          ratio: 1.558
+          alt: Orientational order parameters of flat bilayers and vesicles, snapshots of the inner and outer leaflets, and segmental order profiles.
+          caption: >-
+            Orientational order by leaflet: at a cholesterol fraction of 0.5 the inner leaflet is ordered, while the outer leaflet stays disordered.
     methods: [Coarse-grained MD (Martini), DPPC/cholesterol vesicles, Order parameter, Flip-flop kinetics]
     paper: >-
       J. Yang<sup>†</sup>, <strong>W. Jung</strong><sup>†</sup>, E. S. Song, S. Kwon, Y. Oh, and B. J. Sung*, Curvature Decouples Phase Behavior and Cholesterol
@@ -57,52 +62,55 @@ projects:
     title: "Time to Revisit: Do We Really Equilibrate a Vesicle?"
     period: Mar 2025 – Present
     status: In preparation
+    visual_width: 48%
     visual:
-      - - src: /assets/img/projects/eq_vesicle_pore.jpg
-          ratio: 1.000
-          alt: Cross-section of a DPPC/DIPC/cholesterol vesicle with pores open.
-        - src: /assets/img/projects/eq_vesicle_closed.jpg
-          ratio: 1.008
-          alt: Cross-section of the same vesicle with the pores closed.
-      - - src: /assets/img/projects/vesicle_equilibration_mcmd.jpg
-          ratio: 1.462
-          alt: Hybrid MC–MD cycle rendered from a vesicle membrane, MD then an interleaflet lipid swap then MD.
-      - - src: /assets/img/projects/eq_mcmd_data.png
-          ratio: 1.142
-          alt: Leaflet compositions and internal water during hybrid MC–MD equilibration, and its computational cost compared with pore-mediated equilibration.
-    visual_caption: Pores open and closed (top); hybrid MC–MD, 14× cheaper than the pore method (bottom)
+      - - src: /assets/img/projects/eq_fig1_system.jpg
+          ratio: 2.365
+          alt: Martini DPPC, DIPC, and cholesterol; a vesicle with an open pore and its cross section; and a lipid swap between the leaflets in hybrid MC–MD.
+      - - src: /assets/img/projects/eq_fig2_scheme.jpg
+          ratio: 1.724
+          alt: Two equilibration routes, pore-mediated equilibration closed at 0.1, 1, 10, and 40 microseconds, and hybrid MC–MD equilibration without pores.
+    visual_caption: The simulated vesicle and the lipid swap (top); the two equilibration routes (bottom)
     question: >-
-      Lipids move between vesicle leaflets far more slowly than MD can follow, so how do we know a simulated vesicle has reached equilibrium?
+      Lipids move between vesicle leaflets far more slowly than MD can follow, so how long must a vesicle be equilibrated, and is the result really at
+      equilibrium?
     findings:
-      - I developed a hybrid Monte Carlo–molecular dynamics (MC–MD) method that swaps lipids between leaflets, giving an independent equilibrium reference.
-      - With the widely used pore-mediated protocol, leaflet populations, compositions, and internal water of ternary vesicles take about 40 µs to converge.
-      - The fully converged state matches the MC–MD equilibrium, whereas kinetically trapped states differ and keep changing after the pores close.
+      - Internal water and the inner-leaflet area relax within about 0.4 µs, but the leaflet compositions need about 40 µs, far longer than commonly used.
+      - A hybrid Monte Carlo–molecular dynamics (MC–MD) method that swaps lipids between the leaflets of a sealed vesicle reaches the same equilibrium 14 times faster.
+      - Vesicles sealed earlier stay in metastable states that keep their composition at pore closure and differ in structure and dynamics.
     details:
       - >-
-        <strong>Background.</strong> In MD, phospholipid flip-flop is far slower than accessible simulation times, so the leaflet composition of a
-        vesicle stays close to the initial guess made when it is built. A common remedy opens artificial pores so that lipids and water can redistribute,
-        but how long the pores must stay open, and whether the result is truly at equilibrium, had not been tested systematically for multicomponent
-        vesicles.
+        <strong>Background.</strong> In MD, a sealed vesicle keeps nearly the same number and composition of phospholipids in each leaflet and the same
+        amount of internal water, so these must be equilibrated beforehand. The common protocol opens artificial pores, typically for a few hundred
+        nanoseconds, but whether this is long enough for a multicomponent vesicle, and whether the state reached with open pores is the equilibrium state
+        of the sealed vesicle, had not been tested.
       - >-
-        <strong>Approach.</strong> For DPPC/DIPC/cholesterol vesicles, I followed pore-mediated equilibration for about 60 µs and closed the pores
-        after 0.1, 1, and 10 µs to create kinetically trapped states. As an independent reference, I implemented a hybrid MC–MD scheme in GROMACS in
-        which 1 ns MD segments alternate with Metropolis swap moves of DPPC and DIPC between the leaflets, while cholesterol redistributes by
+        <strong>Approach.</strong> For a 20-nm DPPC/DIPC/cholesterol vesicle (Martini 2), I kept the pores open for tens of microseconds and closed
+        them after 0.1, 1, 10, and 40 µs. As an independent reference without pores, I implemented a hybrid MC–MD method in GROMACS: blocks of 1 ns of MD alternate
+        with 5000 Metropolis swap attempts that exchange DPPC and DIPC between the leaflets with detailed balance, while cholesterol redistributes by
         spontaneous flip-flop.
       - >-
-        <strong>Findings.</strong> Leaflet populations, compositions, and internal water converge only after about 40 µs. The converged vesicle agrees
-        with the MC–MD state in composition, structure, and dynamics, and MC–MD reaches it at more than 14 times lower computational cost. Vesicles
-        closed early differ in packing, order, and diffusion, and some continue to leak water or change domain size and shape after the pores close.
-    figures:
-      - image: /assets/img/projects/detail_eq_poreeq.png
-        ratio: 1.233
-        alt: Internal water, inner-leaflet area, leaflet compositions, and lipid numbers during pore-mediated equilibration over 60 microseconds.
-        caption: >-
-          Pore-mediated equilibration: internal water, leaflet compositions, and lipid numbers approach their final values only after about 40 µs.
-      - image: /assets/img/projects/detail_eq_poreclose.png
-        ratio: 1.144
-        alt: Inner-leaflet DPPC fraction, lipid numbers, and internal water of vesicles whose pores were closed after 0.1, 1, and 10 microseconds.
-        caption: >-
-          Closing the pores after 0.1, 1, and 10 µs leaves kinetically trapped vesicles that differ from the equilibrated state V<sub>eq</sub>.
+        <strong>Slow composition relaxation.</strong> With open pores, the internal water and the inner-leaflet area relax within about 0.4 µs, but the
+        leaflet compositions keep changing for tens of microseconds and converge only after about 40 µs, one to two orders of magnitude longer than the
+        usual pore-opening time. During this period, the inner leaflet becomes enriched in DPPC and cholesterol.
+      - >-
+        <strong>Independent check and early closure.</strong> Hybrid MC–MD reproduces the compositions, structure, and dynamics of the 40-µs vesicle at
+        about 14 times lower computational cost; because the two methods move lipids by different mechanisms, the agreement confirms the equilibrium
+        composition. Vesicles sealed earlier keep the composition they had at pore closure and differ in area per molecule, thickness, chain order,
+        diffusion, and flip-flop, and the vesicle sealed after 0.1 µs keeps leaking water.
+    figure_rows:
+      - - image: /assets/img/projects/eq_fig4_mcmd.png
+          ratio: 0.814
+          alt: Internal water and leaflet compositions during relaxation and osmotic shock, lipid redistribution by swaps and flip-flop, convergence over MC–MD blocks, and wall-clock cost.
+          caption: >-
+            Hybrid MC–MD: relaxation and osmotic shock (A), lipid redistribution by swaps and flip-flop (B), convergence (C), and cost, 14× lower than
+            pore-mediated equilibration (D).
+        - image: /assets/img/projects/eq_fig5_eqchk.png
+          ratio: 1.084
+          alt: Leaflet compositions, area per molecule, thickness, order, radial distribution functions, diffusion, and flip-flop of the pore-mediated and MC–MD vesicles.
+          caption: >-
+            The pore-mediated (V<sub>CG</sub>, 40 µs) and MC–MD (V<sub>MCMD</sub>) vesicles agree in composition, packing, order, RDFs, diffusion, and
+            flip-flop.
     methods: [Hybrid MC–MD, Interleaflet lipid swaps, GROMACS, Ternary vesicles, Pore-mediated equilibration]
     paper: >-
       <strong>W. Jung</strong> and B. J. Sung*, Time to Revisit: Do We Really Equilibrate a Vesicle? In preparation.
@@ -112,6 +120,7 @@ projects:
     title: Structural Origin of Composition-Dependent Fatigue in Zr–Ni–Al Metallic Glasses
     period: Mar 2026 – Present
     status: In preparation
+    visual_width: 36%
     visual:
       - - src: /assets/img/projects/metallic_glass_cycle_ico.jpg
           ratio: 0.884
@@ -128,31 +137,44 @@ projects:
       - The first compression cycle weakens the chemical short-range order, and later cycles do not restore it, making it a candidate descriptor for fatigue.
     details:
       - >-
-        <strong>Background.</strong> The fatigue limit of Zr–Ni–Al metallic glasses increases with Al content. Composition changes the short- and
-        medium-range order of a glass, but which structural feature controls the fatigue response is not known, and classical potentials are not
-        accurate enough to compare compositions.
+        <strong>Background.</strong> Experiments have shown that tailoring the composition, in particular the Al content, raises the fatigue limit of
+        Zr–Ni–Al metallic glasses under cyclic compression. Composition changes the short- and medium-range order of a glass, but which structural feature
+        accounts for this has remained unknown at the atomic level, and classical potentials do not capture the effect of Al accurately enough to compare
+        compositions.
       - >-
-        <strong>Approach.</strong> I trained a moment tensor potential on DFT energies, forces, and stresses (R<sup>2</sup> ≥ 0.94 for all), prepared
-        four glasses (Zr<sub>9</sub>Ni<sub>3</sub>Al<sub>1</sub>, Zr<sub>7</sub>Ni<sub>3</sub>Al<sub>1</sub>, Zr<sub>9</sub>Ni<sub>3</sub>Al<sub>3</sub>,
-        Zr<sub>7</sub>Ni<sub>3</sub>Al<sub>3</sub>) by melt quenching, and analyzed their inherent structures with Voronoi polyhedra, full-icosahedron
-        networks, and the chemical short-range order parameter under uniaxial and cyclic compression.
+        <strong>A transferable potential.</strong> I trained a moment tensor potential (MTP, about 380 parameters) on DFT energies, forces, and stresses
+        over densities of 4–6.8 g/cm<sup>3</sup>. On the test set, the errors are about 10 meV/atom in energy and 0.2 eV/Å in force. For liquids not in
+        the training set, it follows the experimental decrease of density with Al content within 3%, whereas an embedded-atom potential captures only
+        about half of it, and it reproduces the structure factor and the activation energy of Ni diffusion.
       - >-
-        <strong>Findings.</strong> Adding Al strengthens the Zr–Al preference and connects Al-centered full icosahedra into a network that contains
-        about 85% of them, compared with about 20% in the Al-poor glasses, while the polyhedron types barely change. Beyond yield, nearly every atom
-        changes its neighbors, yet the polyhedron statistics are restored. Under cyclic compression, the chemical short-range order is weakened toward a
-        random mixture in the first cycle and is not recovered, which makes it a candidate descriptor for fatigue; the comparison across compositions is
-        in progress.
-    figures:
-      - image: /assets/img/projects/detail_mg_ico.png
-        ratio: 1.827
-        alt: Fraction of atoms at full-icosahedron centers by element and the fraction of full icosahedra in the largest connected cluster for four glasses.
-        caption: >-
-          Full icosahedra by central element (A) and the fraction in the largest connected cluster (B) for the four glasses.
-      - image: /assets/img/projects/detail_mg_cycle_csro.png
-        ratio: 0.484
-        alt: Chemical short-range order parameter of six element pairs in Zr9Ni3Al1 over 100 compression cycles at strain amplitudes of 0.04 and 0.10.
-        caption: >-
-          η<sub>αβ</sub> of Zr<sub>9</sub>Ni<sub>3</sub>Al<sub>1</sub> over 100 cycles, ε<sub>max</sub> = 0.04 (top) and 0.10 (bottom).
+        <strong>Composition.</strong> With the MTP, I prepared four glasses (Zr<sub>9</sub>Ni<sub>3</sub>Al<sub>1</sub>,
+        Zr<sub>7</sub>Ni<sub>3</sub>Al<sub>1</sub>, Zr<sub>9</sub>Ni<sub>3</sub>Al<sub>3</sub>, Zr<sub>7</sub>Ni<sub>3</sub>Al<sub>3</sub>; 6,435
+        atoms, five samples each) by quenching at 10<sup>12</sup> K/s. Coordination numbers and polyhedron types are set by the atomic sizes and barely
+        depend on composition, whereas Al strengthens the Zr–Al preference and connects Al-centered full icosahedra into a network that contains about
+        85% of them, compared with about 20% in the Al-poor glasses.
+      - >-
+        <strong>Cyclic compression.</strong> Below the yield strain (ε<sub>max</sub> = 0.04), 100 cycles leave the energy and the chemical order
+        unchanged and make only 4% of the atoms active. Above it (ε<sub>max</sub> = 0.10), the first cycle raises the inherent-structure energy by about
+        13 meV/atom and activates a third of the atoms; later cycles lower the energy but do not restore the chemical short-range order. The chemical
+        order therefore records both the composition and the deformation history, which makes it a candidate descriptor for the fatigue property.
+    figure_rows:
+      - - image: /assets/img/projects/mg_fig3_parity.png
+          ratio: 0.947
+          alt: MTP versus DFT energies, forces on each element, and normal and shear stresses for the test set.
+          caption: >-
+            Accuracy of the MTP against DFT for energies (A), forces (B), and normal (C) and shear (D) stresses on the test set.
+        - image: /assets/img/projects/mg_fig14_fatigue.png
+          ratio: 0.956
+          alt: Stress, inherent-structure energy, fraction of active atoms, and fraction of atoms that change neighbors over 100 compression cycles at two strain amplitudes.
+          caption: >-
+            Cyclic compression of Zr<sub>9</sub>Ni<sub>3</sub>Al<sub>1</sub> at ε<sub>max</sub> = 0.04 and 0.10: stress, energy, active atoms, and
+            atoms that change neighbors.
+      - - image: /assets/img/projects/mg_fig4_transfer.png
+          ratio: 2.990
+          alt: Density versus Al fraction, static structure factor, and Ni self-diffusion coefficient of Zr–Ni–Al liquids from experiments, an EAM potential, and the MTP.
+          caption: >-
+            Transferability to liquids outside the training set: density versus Al content (A), structure factor (B), and Ni diffusion (C), compared with
+            experiments and an embedded-atom potential.
     methods: [DFT, Moment tensor potential (MLIP), Cyclic-loading MD, Voronoi polyhedra, Chemical short-range order]
 
   - id: ai-in-chemistry

@@ -11,12 +11,13 @@ _styles: |
   .research-projects { --research-muted: color-mix(in srgb, var(--global-text-color) 68%, var(--global-bg-color)); --research-border: color-mix(in srgb, var(--global-text-color) 13%, var(--global-bg-color)); --research-surface: color-mix(in srgb, var(--global-text-color) 3%, var(--global-bg-color)); margin-top: 2.75rem; }
   .research-projects .research-project-group + .research-project-group { margin-top: 3.5rem; }
   .research-projects .research-project-group > h2 { font-size: 1.5rem; font-weight: 600; line-height: 1.35; margin: 0 0 1.25rem; }
-  .research-projects .research-project-card { scroll-margin-top: 6rem; display: grid; grid-template-columns: 38% minmax(0, 1fr); overflow: hidden; border: 1px solid var(--research-border); border-radius: 4px; background: var(--global-bg-color); margin-bottom: 1.5rem; }
+  .research-projects .research-project-card { scroll-margin-top: 6rem; display: grid; grid-template-columns: var(--visual-width, 38%) minmax(0, 1fr); overflow: hidden; border: 1px solid var(--research-border); border-radius: 4px; background: var(--global-bg-color); margin-bottom: 1.5rem; }
   .research-projects .research-project-card--text { grid-template-columns: minmax(0, 1fr); }
-  .research-projects .research-project-visual { display: flex; flex-direction: column; justify-content: center; gap: 0.75rem; min-width: 0; margin: 1.25rem 0 1.25rem 1.25rem; }
+  .research-projects .research-project-visual { display: flex; flex-direction: column; min-width: 0; margin: 1.5rem 0 1.5rem 1.5rem; }
+  .research-projects .research-visual-images { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 0.75rem; }
   .research-projects .research-visual-row { display: flex; gap: 0.5rem; align-items: flex-start; }
   .research-projects .research-visual-row img { display: block; min-width: 0; width: 0; height: auto; }
-  .research-projects .research-project-visual figcaption { font-size: 0.8rem; line-height: 1.55; color: var(--research-muted); text-align: center; }
+  .research-projects .research-project-visual figcaption { margin-top: 0.75rem; font-size: 0.85rem; line-height: 1.6; color: var(--research-muted); text-align: center; }
   .research-projects .research-project-content { display: flex; flex-direction: column; min-width: 0; padding: 1.6rem 1.75rem 1.5rem; }
   .research-projects .research-project-content h3 { font-size: 1.35rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.015em; margin: 0 0 0.5rem; }
   .research-projects .research-project-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; font-size: 0.8rem; line-height: 1.65; margin: 0 0 1rem; color: var(--research-muted); }
@@ -29,14 +30,15 @@ _styles: |
   .research-projects .research-tags li { padding: 0.1rem 0.6rem; border-radius: 999px; background: var(--research-surface); border: 1px solid var(--research-border); font-size: 0.75rem; line-height: 1.6; color: var(--research-muted); }
   .research-projects .research-paper { margin: 1rem 0 0; padding-top: 0.8rem; border-top: 1px solid var(--research-border); font-size: 0.82rem; line-height: 1.6; color: var(--research-muted); }
   .research-projects .research-paper strong { color: var(--global-text-color); }
-  .research-projects .research-details-toggle { align-self: flex-start; margin-top: auto; padding-top: 1rem; padding-bottom: 0; padding-left: 0; padding-right: 0; border: 0; background: transparent; color: var(--global-theme-color); font-family: inherit; font-size: 0.88rem; line-height: 1.65; cursor: pointer; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--global-theme-color) 40%, transparent); text-underline-offset: 0.25em; }
+  .research-projects .research-details-toggle { align-self: flex-start; margin-top: auto; padding-top: 1rem; padding-bottom: 0; padding-left: 0; padding-right: 0; border: 0; background: transparent; color: var(--global-theme-color); font-family: inherit; font-size: 0.85rem; line-height: 1.6; cursor: pointer; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--global-theme-color) 40%, transparent); text-underline-offset: 0.25em; }
   .research-projects .research-details-toggle:hover, .research-projects .research-details-toggle[aria-expanded='true'] { text-decoration-color: currentColor; }
   .research-projects .research-project-details { grid-column: 1 / -1; overflow: hidden; border-top: 1px solid var(--research-border); background: var(--research-surface); }
   .research-projects .research-project-details[hidden] { display: none; }
   .research-projects .research-details-inner { padding: 1.75rem; }
   .research-projects .research-details-inner > p { max-width: 80ch; font-size: 0.95rem; line-height: 1.8; margin: 0 0 0.9rem; }
   .research-projects .research-details-inner > p strong { font-weight: 600; }
-  .research-projects .research-detail-figures { display: flex; gap: 1.25rem; margin: 1.5rem 0 0.25rem; align-items: flex-start; }
+  .research-projects .research-detail-figures { display: flex; gap: 1.25rem; margin: 1.25rem 0 0; align-items: flex-start; }
+  .research-projects .research-details-inner > p + .research-detail-figures { margin-top: 1.5rem; }
   .research-projects .research-detail-figures figure { min-width: 0; width: 0; margin: 0; padding: 0.75rem; background: var(--global-bg-color); border: 1px solid var(--research-border); border-radius: 4px; }
   .research-projects .research-detail-figures img { display: block; width: 100%; height: auto; }
   .research-projects .research-detail-figures figcaption { font-size: 0.8rem; line-height: 1.6; margin-top: 0.65rem; color: var(--research-muted); text-align: center; }
@@ -48,6 +50,7 @@ _styles: |
     .research-projects { margin-top: 2rem; }
     .research-projects .research-project-card { grid-template-columns: minmax(0, 1fr); }
     .research-projects .research-project-visual { margin: 1.25rem 1.25rem 0; }
+    .research-projects .research-visual-images { flex: none; }
     .research-projects .research-project-group--featured .research-project-visual { max-width: 30rem; }
     .research-projects .research-project-content, .research-projects .research-project-group--additional .research-project-content { padding: 1.25rem; }
     .research-projects .research-project-content h3 { font-size: 1.2rem; line-height: 1.35; }
@@ -66,16 +69,18 @@ _styles: |
   <section class="research-project-group research-project-group--{{ group }}" aria-labelledby="{{ group }}-research-heading">
     <h2 id="{{ group }}-research-heading">{% if group == 'featured' %}Featured Research{% else %}Additional Research Projects{% endif %}</h2>
     {% for project in projects %}
-    <article class="research-project-card{% unless project.visual %} research-project-card--text{% endunless %}" id="{{ project.id }}" aria-labelledby="{{ project.id }}-title">
+    <article class="research-project-card{% unless project.visual %} research-project-card--text{% endunless %}" id="{{ project.id }}" aria-labelledby="{{ project.id }}-title"{% if project.visual_width %} style="--visual-width: {{ project.visual_width }}"{% endif %}>
       {% if project.visual %}
       <figure class="research-project-visual">
-        {% for row in project.visual %}
-        <div class="research-visual-row">
-          {% for img in row %}
-          <img src="{{ img.src | relative_url }}" alt="{{ img.alt | escape }}" style="flex: {{ img.ratio }} 1 0%" loading="lazy" data-zoomable>
+        <div class="research-visual-images">
+          {% for row in project.visual %}
+          <div class="research-visual-row">
+            {% for img in row %}
+            <img src="{{ img.src | relative_url }}" alt="{{ img.alt | escape }}" style="flex: {{ img.ratio }} 1 0%" loading="lazy" data-zoomable>
+            {% endfor %}
+          </div>
           {% endfor %}
         </div>
-        {% endfor %}
         {% if project.visual_caption %}<figcaption>{{ project.visual_caption }}</figcaption>{% endif %}
       </figure>
       {% endif %}
@@ -112,13 +117,13 @@ _styles: |
           {% for paragraph in project.details %}
           <p>{{ paragraph }}</p>
           {% endfor %}
-          {% if project.figures.size > 0 %}
+          {% for row in project.figure_rows %}
           <div class="research-detail-figures">
-            {% for figure in project.figures %}
+            {% for figure in row %}
             <figure style="flex: {{ figure.ratio }} 1 0%"><img src="{{ figure.image | relative_url }}" alt="{{ figure.alt | escape }}" loading="lazy" data-zoomable>{% if figure.caption %}<figcaption>{{ figure.caption }}</figcaption>{% endif %}</figure>
             {% endfor %}
           </div>
-          {% endif %}
+          {% endfor %}
         </div>
       </div>
       {% endif %}

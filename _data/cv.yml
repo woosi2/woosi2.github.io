@@ -9,14 +9,16 @@ cv:
   sections:
     RESEARCH INTERESTS:
       - bullet: >-
-          <strong>Molecular mechanisms underlying biological phenomena:</strong> understanding the molecular mechanisms underlying biological functions in
-          complex membranes composed of diverse lipids and proteins, including the effects of membrane curvature
+          <strong>Statistical mechanics of biological systems:</strong> understanding how molecular interactions and membrane curvature govern phase
+          behavior, protein conformational dynamics, and aggregation, and how stochastic dynamics govern molecular transport in biological systems
       - bullet: >-
-          <strong>Structure–dynamics–property relationships in materials:</strong> understanding how local structure and heterogeneous dynamics give rise to
-          phase behavior, mechanical properties, and ion transport in polymers and electrolytes
+          <strong>Glassy dynamics and nonequilibrium statistical mechanics:</strong> understanding the microscopic origins of structural relaxation and
+          dynamical heterogeneity in disordered materials, particularly how local structure and collective rearrangements govern long-time dynamics under
+          external driving
       - bullet: >-
-          <strong>Physics-guided computational methods development:</strong> developing physics-guided computational methods based on statistical mechanics
-          and machine learning to overcome existing simulation limitations and explore complex molecular phenomena
+          <strong>Physics-guided computational methods development:</strong> developing computational methods based on statistical mechanics and machine
+          learning, including coarse-grained models and enhanced sampling methods, to explore equilibrium and nonequilibrium phenomena in complex molecular
+          systems
     EDUCATION:
       - date_range: Mar 2025 – Present
         title: Sogang University
@@ -65,10 +67,10 @@ cv:
       - date_range: Mar 2026 – Present
         title: Identification of Microscopic Fatigue Mechanisms in Metallic Glasses Using Machine-Learned Interatomic Potentials (MLIP)
         highlights:
-          - Developed a DFT-trained Moment Tensor Potential (MTP) for Zr–Ni–Al metallic glasses across a wide range of compositions, validating structural
-            and dynamical properties.
-          - Currently investigating microscopic fatigue mechanisms under cyclic loading by analyzing atomic-scale correlations between local structure and
-            non-affine deformation.
+          - Developed a DFT-trained Moment Tensor Potential (MTP) for Zr–Ni–Al metallic glasses and validated its transferability against experimental
+            structural and dynamical data across compositions.
+          - Investigating dynamic heterogeneity and microscopic structural descriptors of fatigue under cyclic loading using van Hove correlation functions,
+            non-affine displacement calculations, and Voronoi analysis.
       - date_range: Mar 2025 – Present
         title: Development of a Hybrid Monte Carlo–Molecular Dynamics (MC–MD) Method for Reliable Lipid Vesicle Equilibration
         highlights:
@@ -107,16 +109,17 @@ cv:
           - Assisted 16 undergraduate students with general chemistry experiments and laboratory techniques.
     ADDITIONAL EXPERIENCE:
       - date_range: Dec 2020 – Mar 2025
-        title: Chemistry Assessment Development Team Lead
+        title: Chemistry Assessment Development Team – Deputy Team Lead
         subtitle: VERADI Co., Ltd.
         subtitle_italic: true
         location: Seoul, South Korea
         location_on_subtitle: true
         highlights:
-          - Developed chemistry assessment items for Korea's College Scholastic Ability Test (CSAT) and coordinated the production of published mock exams,
-            including the <em>Helios</em> series.
+          - Coordinated team members, assigned tasks, and managed production schedules.
+          - Developed chemistry assessment items for Korea's College Scholastic Ability Test (CSAT) and participated in the development and publication of
+            mock exams, including the <em>Helios</em> series.
       - date_range: Aug 2018 – Jun 2020
-        title: Air Operations Support (CQ)
+        title: Air Operations Support (CQ) — Sergeant (Full-time)
         subtitle: Republic of Korea Air Force
         subtitle_italic: true
         location: South Korea
@@ -124,6 +127,7 @@ cv:
         highlights:
           - Communicated flight schedules and operational alerts to flying squadrons.
     TECHNICAL SKILLS & LANGUAGES:
-      - bullet: "<strong>Programming:</strong> LaTeX, Fortran, Python"
-      - bullet: "<strong>Software:</strong> PyTorch, LAMMPS, GROMACS, OpenMM, OVITO, VMD"
+      - bullet: "<strong>Programming:</strong> Python, Fortran, Bash"
+      - bullet: "<strong>Computational methods:</strong> LAMMPS, GROMACS, OpenMM, VASP, Gaussian, PyTorch, MTP"
+      - bullet: "<strong>Scientific tools:</strong> OVITO, VMD, Linux, SLURM, LaTeX"
       - bullet: "<strong>Languages:</strong> Korean (native), English"
