@@ -8,7 +8,7 @@ nav_order: 5
 ---
 
 <!-- To add a post: put photos in assets/img/life/ and add _life/YYYY-MM-DD-short-name.md with
-     front matter `title`, `date` (optional `date_end`), and `images` (a list of `src` + optional `caption`),
+     front matter `title`, `date` (optional `date_end`), and `images` (a list of `src` or `youtube: <video id>`, + optional `caption`),
      followed by a couple of lines of text. Posts are grouped into year tabs automatically. -->
 
 <style>
@@ -79,6 +79,12 @@ nav_order: 5
     width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: contain;
+  }
+  .life .slide iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    border: 0;
   }
   .life .slide figcaption {
     padding: 0.5rem 0.25rem 0;
@@ -182,7 +188,11 @@ nav_order: 5
             <div class="track">
               {% for image in post.images %}
                 <figure class="slide">
-                  <img src="{{ image.src | relative_url }}" alt="{{ image.caption | default: post.title | escape }}" loading="lazy">
+                  {% if image.youtube %}
+                    <iframe src="https://www.youtube-nocookie.com/embed/{{ image.youtube }}" title="{{ image.caption | default: post.title | escape }}" loading="lazy" allow="encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  {% else %}
+                    <img src="{{ image.src | relative_url }}" alt="{{ image.caption | default: post.title | escape }}" loading="lazy">
+                  {% endif %}
                   {% if image.caption %}<figcaption>{{ image.caption | escape }}</figcaption>{% endif %}
                 </figure>
               {% endfor %}

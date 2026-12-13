@@ -6,4 +6,4 @@ images:
     caption: Talks at the homecoming day.
 ---
 
-Prof. Yethiraj's former students, now professors, got together for a homecoming day. Dr. Inhyuk Jang and Dr. Hyeonjeong Bae visited and gave talks.
+Dr. Inhyuk Jang and Dr. Hyeonjeong Bae, former students of Prof. Bong June Sung and our lab seniors, visited after earning their Ph.D.s at the University of Wisconsin–Madison, and gave talks.
