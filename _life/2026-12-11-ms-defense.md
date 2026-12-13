@@ -1,5 +1,5 @@
 ---
-title: Defense done, now an M.S.
+title: Thesis defense passed!
 date: 2026-12-11
 images:
   - src: assets/img/life/2026-12-11-ms-defense-1.jpg

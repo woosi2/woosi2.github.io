@@ -7,7 +7,7 @@ projects:
     group: featured
     title: Curvature-Induced Leaflet Asymmetry in Small Vesicles
     period: Jul 2024 – Present
-    status: Submitted
+    status: Under revision
     visual_width: 43%
     visual:
       - caption: Order and cholesterol flip-flop rate of each leaflet
@@ -59,7 +59,7 @@ projects:
     methods: [Coarse-grained MD (Martini), DPPC/cholesterol vesicles, Order parameter, Flip-flop kinetics]
     paper: >-
       J. Yang<sup>†</sup>, <strong>W. Jung</strong><sup>†</sup>, E. S. Song, S. Kwon, Y. Oh, and B. J. Sung*, Curvature Decouples Phase Behavior and Cholesterol
-      Flip-Flop between the Inner and Outer Leaflets of Small Unilamellar Vesicles. Submitted.
+      Flip-Flop between the Inner and Outer Leaflets of Small Unilamellar Vesicles. Under revision.
 
   - id: vesicle-equilibration
     group: featured
