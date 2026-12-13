@@ -165,5 +165,13 @@ _styles: |
     document.querySelectorAll(".research-details-toggle").forEach((button) => {
       button.addEventListener("click", () => setExpanded(button, button.getAttribute("aria-expanded") !== "true"));
     });
+    // Arriving from a link such as /research/#vesicle-equilibration opens that card's details.
+    const target = location.hash && document.getElementById(location.hash.slice(1));
+    const toggle = target && target.querySelector(".research-details-toggle");
+    if (toggle) {
+      setExpanded(toggle, true);
+      // Scroll after the page's own load handlers, leaving room for the fixed navbar.
+      window.addEventListener("load", () => setTimeout(() => window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - 80 }), 50));
+    }
   })();
 </script>
