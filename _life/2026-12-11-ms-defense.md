@@ -6,4 +6,4 @@ images:
     caption: "The lab's surprise cake: User@SMCC:~$ mv BS MS"
 ---
 
-My classmates Yeseong Hong and Jina Yu and I all passed our M.S. thesis defenses. Thanks to everyone for the hard work, and to the lab for the surprise cake.
+Yeseong Hong, Jina Yu, and I, labmates who started the M.S. program together, all passed our thesis defenses. Thanks to both of them for the hard work, and to the lab for the surprise cake.
