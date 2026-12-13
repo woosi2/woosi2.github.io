@@ -86,6 +86,7 @@ My research interests lie in **soft matter**, **statistical mechanics**, and **m
   }
   .research details > p.research-links {
     font-size: 0.9rem;
+    text-align: right;
   }
   @media (min-width: 576px) {
     .post > article > .profile {
@@ -173,7 +174,7 @@ Currently, my research follows two directions:
 
 I study how membrane curvature induces asymmetry in cholesterol flip-flop dynamics and phase behavior in DPPC/cholesterol vesicles. Building on the asymmetry found in binary vesicles, I am extending my research to more complex ternary vesicles known to form raft-like domains. To investigate phase behavior in these systems under well-defined equilibrium conditions, I am currently developing a vesicle equilibration methodology based on hybrid Monte Carlo–molecular dynamics.
 
-<p class="research-links">Details: <a href="{{ '/research/' | relative_url }}#vesicle-leaflet-asymmetry">leaflet asymmetry &rarr;</a> · <a href="{{ '/research/' | relative_url }}#vesicle-equilibration">vesicle equilibration &rarr;</a></p>
+<p class="research-links">Details: <a href="{{ '/research/' | relative_url }}#vesicle-leaflet-asymmetry">leaflet asymmetry</a>, <a href="{{ '/research/' | relative_url }}#vesicle-equilibration">vesicle equilibration</a></p>
 
 </details>
 
@@ -182,7 +183,7 @@ I study how membrane curvature induces asymmetry in cholesterol flip-flop dynami
 
 The general mechanism underlying the low fatigue limit of metallic glasses remains unclear. To investigate this problem across a broad range of compositions, I developed a machine-learning interatomic potential (MLIP) trained on DFT data. I am now studying the relationship between local atomic structure and atomic rearrangements to uncover the microscopic mechanisms of fatigue in metallic glasses.
 
-<p class="research-links"><a href="{{ '/research/' | relative_url }}#metallic-glass-fatigue">Details &rarr;</a></p>
+<p class="research-links"><a href="{{ '/research/' | relative_url }}#metallic-glass-fatigue">Details</a></p>
 
 </details>
 
